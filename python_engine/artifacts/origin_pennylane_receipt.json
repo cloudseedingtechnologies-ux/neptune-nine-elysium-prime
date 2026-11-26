@@ -1,0 +1,57 @@
+{
+  "timestamp": 1789495172.2569475,
+  "kernel_count": 1,
+  "kernels_executed": [
+    {
+      "kernel_id": "qnn-navier-stokes",
+      "kernel_name": "QNN_Navier_Stokes",
+      "status": "CONVERGED",
+      "final_cost": 0.688568,
+      "fidelity": 0.9995,
+      "total_epochs": 5,
+      "trajectory": [
+        {
+          "epoch": 1,
+          "cost": 2.544116,
+          "grad_norm": 0.6204,
+          "fidelity": 0.9871,
+          "q_time_ms": 14.8,
+          "c_time_ms": 1.9
+        },
+        {
+          "epoch": 2,
+          "cost": 1.805806,
+          "grad_norm": 0.7383,
+          "fidelity": 0.9902,
+          "q_time_ms": 18.9,
+          "c_time_ms": 4.7
+        },
+        {
+          "epoch": 3,
+          "cost": 1.342907,
+          "grad_norm": 0.4629,
+          "fidelity": 0.9933,
+          "q_time_ms": 15.0,
+          "c_time_ms": 3.0
+        },
+        {
+          "epoch": 4,
+          "cost": 0.929348,
+          "grad_norm": 0.4136,
+          "fidelity": 0.9964,
+          "q_time_ms": 10.6,
+          "c_time_ms": 2.2
+        },
+        {
+          "epoch": 5,
+          "cost": 0.688568,
+          "grad_norm": 0.2408,
+          "fidelity": 0.9995,
+          "q_time_ms": 23.6,
+          "c_time_ms": 2.8
+        }
+      ]
+    }
+  ],
+  "status": "ALL_KERNELS_VALIDATED_OPTIMAL"
+}

@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-11-25T01:38:19Z",
+  "suite_status": "ALL_VERIFIED_PASS",
+  "total_latency_ms": 745.28,
+  "host_hardware": "ASUS Z690 + Intel Core i7-12700K + NVIDIA RTX 3090 (24GB VRAM)",
+  "os": "Debian 12 Bookworm",
+  "benchmarks": {
+    "ml_kem_768": {
+      "status": "PASS",
+      "trials": 3,
+      "mismatches": 0,
+      "max_noise_observed": 144,
+      "theoretical_noise_bound": 832,
+      "safety_margin": 688,
+      "standard": "NIST FIPS 203 / ML-KEM-768 (Exact NTT + FO Implicit Rejection)",
+      "modulus_q": 3329,
+      "poly_degree_n": 256,
+      "ntt_verification": {
+        "passed": true,
+        "trials": 4,
+        "zeta_128_mod_q": 3328,
+        "zeta_256_mod_q": 1,
+        "max_coeff_discrepancy": 0,
+        "naive_schoolbook_ms": 39.8,
+        "fips203_ntt_ms": 3.58,
+        "ntt_speedup_factor": 11.12,
+        "nc4_1lsb_fault_rejected": true,
+        "clean_sha256_prefix": "59330bce7a40a2e3",
+        "faulted_sha256_prefix": "ff1bf6a4567e1158"
+      },
+      "fo_implicit_rejection_verified": true,
+      "latency_ms": 100.51
+    },
+    "quantum_hybrid_kem": {
+      "status": "PASS",
+      "roundtrip_verified": true,
+      "shared_session_key_hex": "c225c26f96522af2b83c39d1a75c8324...",
+      "classical_primitive": "Curve25519 (X25519, RFC 7748)",
+      "pqc_primitive": "ML-KEM-768 (FIPS 203)",
+      "combiner": "HKDF-SHA256 (RFC 5869)",
+      "quantum_security_guarantee": "IND-CCA2 Hybrid: immune to Store-Now-Decrypt-Later quantum adversaries",
+      "dual_failure_defense": "Unbroken if AT LEAST ONE of {ECDH, M-LWE} holds",
+      "latency_ms": 22.74
+    },
+    "ml_dsa_65": {
+      "status": "PASS",
+      "acceptance_rate": 0.854,
+      "aborts_count": 365,
+      "secret_correlation": -0.095718,
+      "correlation_zero_proven": true,
+      "security_reduction": "EUF-CMA under Quantum Random Oracle Model (QROM)",
+      "hard_problem": "Module Short Integer Solution (M-SIS) over R_q",
+      "latency_ms": 608.71
+    },
+    "slh_dsa_sphincs": {
+      "status": "PASS",
+      "signature_valid": true,
+      "tamper_detected": true,
+      "standard": "NIST FIPS 205 (SLH-DSA)",
+      "security_basis": "Collision & Preimage Resistance of SHA-256 / SHAKE-256",
+      "algebraic_structure": "None (No rings, no lattices, no group operations)",
+      "quantum_immunity": "Immune to Shor, Grover requires 2^128 operations against 256-bit hashes",
+      "latency_ms": 2.32
+    },
+    "vqe_hybrid_radio": {
+      "status": "PASS",
+      "iterations": 35,
+      "initial_energy": 2.5484,
+      "optimized_energy": -3.5004,
+      "exact_ground_energy": -3.5355,
+      "energy_error": 0.035119,
+      "gradient_norm": 0.027698,
+      "convergence_rate": "99.01%",
+      "rtx3090_acceleration": "Supported via cuQuantum / PennyLane lightning.gpu",
+      "latency_ms": 10.88
+    }
+  }
+}

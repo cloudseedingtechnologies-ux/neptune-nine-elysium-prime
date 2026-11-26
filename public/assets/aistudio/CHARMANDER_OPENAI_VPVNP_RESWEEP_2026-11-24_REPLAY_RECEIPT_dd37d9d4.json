@@ -1,0 +1,33 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_OPENAI_VPVNP_RESWEEP_2026-11-24.tgz",
+ "archive_sha256": "c1dd01004af62475d4f01db99dbaa928a11f34d5b98f81febf34545c543b6c21",
+ "archive_bytes": 7132046,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (3263)",
+ "replay": {
+  "status": "PASS",
+  "lines": [
+   "PASS paper_sha",
+   "PASS r1_scan",
+   "PASS r1_matches_retained",
+   "PASS r1_mutation",
+   "PASS r2_hub_move",
+   "PASS r2_mutation",
+   "PASS r3_bound_regimes",
+   "PASS r4_model_adapter_mutation",
+   "PASS r4_circ_check_mutation",
+   "PASS r5_gate_unitarity",
+   "REPLAY ALL PASS"
+  ],
+  "err": ""
+ },
+ "status": "PASS",
+ "receipt_time": "2026-11-24 01:41:00 PST",
+ "scratch": "~/projects/qforge-atlas/external/openai-vpvnp-resweep-2026-11-24/seal/scratch/CHARMANDER_OPENAI_VPVNP_RESWEEP_2026-11-24_receipt_wi4rb1pk (left in place; no rm)"
+}

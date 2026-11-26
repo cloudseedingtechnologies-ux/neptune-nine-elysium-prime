@@ -1,0 +1,16 @@
+{
+  "history": [
+    {
+      "type": "RIEMANN_ZERO",
+      "t": 14.1347,
+      "magnitude": 0.006663574477011864,
+      "timestamp": 1791261204.0891957
+    },
+    {
+      "type": "RIEMANN_ZERO",
+      "t": 14.1347,
+      "magnitude": 0.006663574477011864,
+      "timestamp": 1791261568.723826
+    }
+  ]
+}

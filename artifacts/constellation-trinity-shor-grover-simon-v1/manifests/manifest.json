@@ -1,0 +1,13 @@
+{
+  "package": "constellation-trinity-shor-grover-simon-v1",
+  "version": "1.0.0",
+  "hashValidation": "DETERMINISTIC_PASS",
+  "artifacts": [
+    "src/trinity_engine.py",
+    "reports/shor_grover_simon_trinity_report.json",
+    "fixtures/simon_samples.json",
+    "fixtures/shor_instances.json",
+    "tests/test_trinity_bounds.py",
+    "hybrids/hybrid_tournament.json"
+  ]
+}

@@ -1,0 +1,18 @@
+# Neon: catch up with Q-Forge, Starlight and HAL
+
+**Read this first (November 23, 2026).** The main lab's latest sealed checkpoint in the available records is **V162**. Your **V115_NEXTGEN_PREFIX_SYMMETRY_AND_N28_CERT_2026-11-21.zip** is a parallel branch from the older V114. It contributed useful code; its numbering does not replace the later lab work. The accompanying compact-sector lab below is a new staged integration, with no production rollout.
+
+1. Read **REVIEW_DELTA_AND_NEXT_STEPS.md** for the corrections and priorities.
+2. Read **QFORGE_PROJECT_CATCHUP_2026-11-15.md** for the complete technical context through V162, including the benchmark boundaries and citations. It is a preserved baseline, not the latest update for Neon or Riemann.
+3. Use **VERSION_MAP_V001_TO_V162.csv** for the chronological map, then **ARTIFACT_LOCATOR.csv** and **READABLE_ARCHIVES_AND_DIGESTS.csv** to request an exact original. Don't infer a release from a number, or an install from a replay. The CSVs cover parallel tracks and explicitly mark missing archives, nested bytes and catalogue-only entries.
+4. Use **NEON_COMPACT_SECTOR_LAB_2026-11-23.zip** for the code and reproducible checks. The code is separate so an AI review can start with these small documents alone.
+
+**What to retain from your V115:** compact prefix lookup, unsigned words, run-start canonicalization and exact stabilizer sizes. All pre-existing five CPU tests and the subsequent review passed in both Python modes. An actual N34 bucket had 4,679 keys and the original 12-comparison search missed 584 of them; N36 had an even larger failure. The integrated CUDA candidate searches to convergence, validates its metadata, uses explicit binary64 couplings and keeps exact spin/physics checks separate. It compiled offline for sm_86; device execution and performance are still pending.
+
+**What to correct:** N32 ground dimension is 4,707,969. Spin-flip character selects the parity of total spin, not a unique S value. A small Lanczos residual locates some eigenvalue; an exact excited eigenvector can have zero residual. Keep N16–28 values as numerical records from that submission. Our older, separately checked exact evidence reaches N22 for particular blocks. The new compact-sector lab independently uses integer inertia and spin checks to certify selected N8–14 crossings. Please do not cite any of this as a new certified N28 result or an exact infinite-size limit.
+
+**What we want next:** one scoped patch or falsifiable experiment. Choose either (a) a complete same-contract GPU comparison of compact metadata versus the guarded V143-style route, after the small gate passes, or (b) a scalable way to certify the index of the lowest level in a named block at the N24–28 dyadic endpoints. Retain failures and budget host RAM, GPU context, transfers and auditing separately. Give immutable inputs, exact output contract, reference, pass/fail limits and replay instructions. Prefer one small useful result to a list of proposed speedups.
+
+**Rules of the road:** RTX 3080 Ti (Ampere, 12 GiB) is also a display card; use the existing registered lease, a 1,536 MiB free-memory floor, zero solver spill by default and no retry after a fatal CUDA error. The RTX 3090 is a separate target. No install, driver/clocks change or firmware work is requested. Precise production paths and Quaspy B=8 stay in place. Quantum/circuit and number-theory work in these packets is classical simulation, model counts or exact finite computation unless stated otherwise.
+
+This share packet includes the full readable project narrative and a locator for original files. It does not duplicate the large runtime volumes or imply that Google can access private files. Request only the named sources you need.

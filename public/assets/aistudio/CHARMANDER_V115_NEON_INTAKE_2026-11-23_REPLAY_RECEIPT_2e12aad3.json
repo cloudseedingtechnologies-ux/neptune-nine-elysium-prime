@@ -1,0 +1,39 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_V115_NEON_INTAKE_2026-11-23.tgz",
+ "archive_sha256": "e3c988966ae91f820c77ca3213c05df02c03c3a913e24724cf197fe38b665d26",
+ "archive_bytes": 121204,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (215)",
+ "replay": {
+  "status": "PASS",
+  "checks": {
+   "extrap_recompute": true,
+   "honest_accept": true,
+   "plants_rejected": {
+    "R1_N16_dE_hi_sign_flipped": true,
+    "R2_N28_bracket_inverted": true,
+    "R3_N22_cert_false_but_all_true": true,
+    "R4_N24_residual_bigger_than_gap": true,
+    "R5_gstar_outside_bracket": true,
+    "R6_dims_wrong": true
+   },
+   "tight_sign_pattern": true,
+   "cert_rigorous_N": [
+    16,
+    18,
+    20,
+    22,
+    24
+   ]
+  }
+ },
+ "status": "PASS",
+ "receipt_time": "2026-11-23 20:05:15 PST",
+ "scratch": "~/projects/qforge-atlas/external/v115-neon-intake-2026-11-23/seal/scratch/CHARMANDER_V115_NEON_INTAKE_2026-11-23_receipt_fp6k36vq (left in place; no rm)"
+}

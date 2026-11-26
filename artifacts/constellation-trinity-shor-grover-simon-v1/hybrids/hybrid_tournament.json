@@ -1,0 +1,142 @@
+[
+  {
+    "rank": 1,
+    "id": "SGS-H04",
+    "name": "Shor-Simon HSP Interchange",
+    "status": "PROMISING_ARCHITECTURE",
+    "domain": "Unified HSP"
+  },
+  {
+    "rank": 2,
+    "id": "SGS-H05",
+    "name": "Trinity Structure-First Amplifier",
+    "status": "PROMISING_ROUTER",
+    "domain": "Adaptive Routing"
+  },
+  {
+    "rank": 3,
+    "id": "SGS-H09",
+    "name": "Fixed-Point Prior Grover",
+    "status": "NEXT_IMPLEMENT",
+    "domain": "Amplitude Amplification"
+  },
+  {
+    "rank": 4,
+    "id": "SGS-H12",
+    "name": "Baofeng CTCSS/DCS Tone Subgroup Detector",
+    "status": "FIELD_DEPLOYED",
+    "domain": "RF & Signal Intelligence"
+  },
+  {
+    "rank": 5,
+    "id": "SGS-H15",
+    "name": "Quantum Fourier Spectrum Channelizer",
+    "status": "REALTIME_DSP",
+    "domain": "SDR & RF Waterfall"
+  },
+  {
+    "rank": 6,
+    "id": "SGS-H16",
+    "name": "CUDA Tensor-Core Statevector Emulator",
+    "status": "HARDWARE_MAXIMIZED",
+    "domain": "Quantum Simulation"
+  },
+  {
+    "rank": 7,
+    "id": "SGS-H19",
+    "name": "Fault-Tolerant Syndrome-Decoded Simon Sieve",
+    "status": "ERROR_CORRECTING",
+    "domain": "Syndrome Decoding"
+  },
+  {
+    "rank": 8,
+    "id": "SGS-H11",
+    "name": "Coset-Lattice Sieve Hybrid",
+    "status": "PROMISING_RESEARCH",
+    "domain": "Lattice Reduction"
+  },
+  {
+    "rank": 9,
+    "id": "SGS-H14",
+    "name": "Reversible Modular Exponentiation Pipeline",
+    "status": "OPTIMIZED_PIPELINE",
+    "domain": "Quantum Arithmetic"
+  },
+  {
+    "rank": 10,
+    "id": "SGS-H17",
+    "name": "Bayesian Prior Amortizer",
+    "status": "DECISION_THEORY",
+    "domain": "Cost Accounting"
+  },
+  {
+    "rank": 11,
+    "id": "SGS-H06",
+    "name": "Echo-Gated SGS Tournament",
+    "status": "BOUNDED_PASS",
+    "domain": "Cross-Algorithm Benchmark"
+  },
+  {
+    "rank": 12,
+    "id": "SGS-H07",
+    "name": "Semiclassical Shor + Learned Search",
+    "status": "TYPED_CANDIDATE",
+    "domain": "Phase Estimation"
+  },
+  {
+    "rank": 13,
+    "id": "SGS-H08",
+    "name": "Simon Promise Gate for PQ Claims",
+    "status": "SAFETY_GATE",
+    "domain": "Post-Quantum Verification"
+  },
+  {
+    "rank": 14,
+    "id": "SGS-H10",
+    "name": "Trinity Multi-Fidelity Backend Matrix",
+    "status": "TYPED_CANDIDATE",
+    "domain": "Hardware Acceleration"
+  },
+  {
+    "rank": 15,
+    "id": "SGS-H13",
+    "name": "Asynchronous QFT Phase Slip Corrector",
+    "status": "NOISE_RESILIENT",
+    "domain": "Noise Correction"
+  },
+  {
+    "rank": 16,
+    "id": "SGS-H18",
+    "name": "Zero-Knowledge Discrete-Log Proof Sieve",
+    "status": "CRYPTOGRAPHIC_PROOF",
+    "domain": "Formal Verification"
+  },
+  {
+    "rank": 17,
+    "id": "SGS-H20",
+    "name": "Constellation Trinity Nexus Router",
+    "status": "COCKPIT_INTEGRATED",
+    "domain": "System Synthesis"
+  },
+  {
+    "rank": 18,
+    "id": "SGS-H03",
+    "name": "Shor Residual Period Grover",
+    "status": "RESOURCE_MODEL_REQUIRED",
+    "domain": "Factoring & Orders"
+  },
+  {
+    "rank": 19,
+    "id": "SGS-H02",
+    "name": "Noisy Simon Soft-Prior Grover",
+    "status": "NEEDS_CHEAP_PRIOR",
+    "domain": "Fault-Tolerant HSP"
+  },
+  {
+    "rank": 20,
+    "id": "SGS-H01",
+    "name": "Simon Residual Grover",
+    "status": "BASELINE_WINS",
+    "domain": "Hidden Subgroup / Search"
+  }
+]

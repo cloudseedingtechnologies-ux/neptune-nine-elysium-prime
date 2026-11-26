@@ -1,0 +1,25 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_V164C_SHOR_NEXT_2026-11-23_R2.tgz",
+ "archive_sha256": "dd22c6077f15a2a1474364a5851930451aa6512bee14eaa82ea89bdb3cb48755",
+ "archive_bytes": 164243,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (76)",
+ "replay": {
+  "status": "PASS",
+  "prereg_sha_ok": true,
+  "race_rerun_identical_3_bases_excl_cpu_time": true,
+  "analysis_wins_identical": true,
+  "qsampler_mutation_verdict": true,
+  "staged_smoke_pass": true,
+  "v164_repro_pass": true
+ },
+ "status": "PASS",
+ "receipt_time": "2026-11-23 22:56:51 PST",
+ "scratch": "~/projects/qforge-atlas/external/v164c-shor-next-2026-11-23/seal/scratch/CHARMANDER_V164C_SHOR_NEXT_2026-11-23_R2_receipt_egv2536h (left in place; no rm)"
+}

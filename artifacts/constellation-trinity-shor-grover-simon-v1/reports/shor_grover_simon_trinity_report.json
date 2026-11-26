@@ -1,0 +1,306 @@
+{
+  "engine": "Constellation Trinity Forge v1",
+  "purePythonExecution": true,
+  "timestamp": "2026-09-04T21:04:03Z",
+  "metrics": {
+    "simonIdealMean": "8.652 oracle samples",
+    "simon15Noise": "0.583 recovery rate",
+    "groverUniformToPrior": "12 -> 3 queries (4% prior)",
+    "shorIdeal8Shot": "0.660",
+    "simonGroverCost": "15.507 vs 10.533 (Pure Simon wins)",
+    "breakEvenRatio": "2.6595x quantum marking cost ratio"
+  },
+  "simonNoise": [
+    {
+      "constraintNoise": 0,
+      "recoveryRate": 1.0,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.02,
+      "recoveryRate": 1.0,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.05,
+      "recoveryRate": 0.95,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.1,
+      "recoveryRate": 0.7917,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.15,
+      "recoveryRate": 0.5833,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.2,
+      "recoveryRate": 0.425,
+      "trials": 120
+    }
+  ],
+  "groverArbitraryPrior": [
+    {
+      "initialTargetMass": 0.00390625,
+      "oracleQueries": 12,
+      "success": 0.9999470421032736
+    },
+    {
+      "initialTargetMass": 0.01,
+      "oracleQueries": 7,
+      "success": 0.9953444003575992
+    },
+    {
+      "initialTargetMass": 0.02,
+      "oracleQueries": 5,
+      "success": 0.9999014236363264
+    },
+    {
+      "initialTargetMass": 0.04,
+      "oracleQueries": 3,
+      "success": 0.9742100596326401
+    },
+    {
+      "initialTargetMass": 0.08,
+      "oracleQueries": 2,
+      "success": 0.9813444608000002
+    },
+    {
+      "initialTargetMass": 0.16,
+      "oracleQueries": 5,
+      "success": 0.9659087519909276
+    },
+    {
+      "initialTargetMass": 0.001,
+      "oracleQueries": 24,
+      "success": 0.999558144631399
+    }
+  ],
+  "groverPriorCosts": [
+    {
+      "priorConstructionCostOracleEquiv": 0,
+      "uniformEndToEnd": 12,
+      "learnedPriorEndToEnd": 3,
+      "learnedWins": true
+    },
+    {
+      "priorConstructionCostOracleEquiv": 2,
+      "uniformEndToEnd": 12,
+      "learnedPriorEndToEnd": 5,
+      "learnedWins": true
+    },
+    {
+      "priorConstructionCostOracleEquiv": 5,
+      "uniformEndToEnd": 12,
+      "learnedPriorEndToEnd": 8,
+      "learnedWins": true
+    },
+    {
+      "priorConstructionCostOracleEquiv": 10,
+      "uniformEndToEnd": 12,
+      "learnedPriorEndToEnd": 13,
+      "learnedWins": false
+    },
+    {
+      "priorConstructionCostOracleEquiv": 20,
+      "uniformEndToEnd": 12,
+      "learnedPriorEndToEnd": 23,
+      "learnedWins": false
+    },
+    {
+      "priorConstructionCostOracleEquiv": 40,
+      "uniformEndToEnd": 12,
+      "learnedPriorEndToEnd": 43,
+      "learnedWins": false
+    }
+  ],
+  "shorNoise": [
+    {
+      "bitFlipProb": 0,
+      "shots": 1,
+      "factorRecoveryRate": 0.49,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0,
+      "shots": 4,
+      "factorRecoveryRate": 0.64,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0,
+      "shots": 8,
+      "factorRecoveryRate": 0.66,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.005,
+      "shots": 1,
+      "factorRecoveryRate": 0.48,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.005,
+      "shots": 4,
+      "factorRecoveryRate": 0.64,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.005,
+      "shots": 8,
+      "factorRecoveryRate": 0.65,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.01,
+      "shots": 1,
+      "factorRecoveryRate": 0.52,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.01,
+      "shots": 4,
+      "factorRecoveryRate": 0.64,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.01,
+      "shots": 8,
+      "factorRecoveryRate": 0.73,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.02,
+      "shots": 1,
+      "factorRecoveryRate": 0.45,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.02,
+      "shots": 4,
+      "factorRecoveryRate": 0.67,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.02,
+      "shots": 8,
+      "factorRecoveryRate": 0.71,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.05,
+      "shots": 1,
+      "factorRecoveryRate": 0.44,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.05,
+      "shots": 4,
+      "factorRecoveryRate": 0.66,
+      "trials": 100
+    },
+    {
+      "bitFlipProb": 0.05,
+      "shots": 8,
+      "factorRecoveryRate": 0.64,
+      "trials": 100
+    }
+  ],
+  "cachingReport": {
+    "requests": 2000,
+    "uniqueKeys": 178,
+    "cacheHitRate": 0.911,
+    "uncachedPowCalls": 2000,
+    "cachedPowCalls": 178,
+    "savedPowCalls": 1822
+  },
+  "simonResidualArena": [
+    {
+      "simonSamples": 0,
+      "meanResidualCandidates": 1023,
+      "meanHybridOracleCost": 100,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 1,
+      "meanResidualCandidates": 511,
+      "meanHybridOracleCost": 69,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 2,
+      "meanResidualCandidates": 258.41,
+      "meanHybridOracleCost": 50.267,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 3,
+      "meanResidualCandidates": 127.85,
+      "meanHybridOracleCost": 35.107,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 4,
+      "meanResidualCandidates": 63.85,
+      "meanHybridOracleCost": 28.107,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 5,
+      "meanResidualCandidates": 32.92,
+      "meanHybridOracleCost": 21.48,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 6,
+      "meanResidualCandidates": 17.77,
+      "meanHybridOracleCost": 18.693,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 7,
+      "meanResidualCandidates": 9.35,
+      "meanHybridOracleCost": 28.04,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 8,
+      "meanResidualCandidates": 5.19,
+      "meanHybridOracleCost": 20.507,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    },
+    {
+      "simonSamples": 9,
+      "meanResidualCandidates": 3.44,
+      "meanHybridOracleCost": 15.507,
+      "pureSimonMeanOracleQueries": 10.533,
+      "hybridWins": false
+    }
+  ],
+  "bestSimonResidual": {
+    "simonSamples": 9,
+    "meanResidualCandidates": 3.44,
+    "meanHybridOracleCost": 15.507,
+    "pureSimonMeanOracleQueries": 10.533,
+    "hybridWins": false
+  },
+  "shorResidualArena": {
+    "meanCandidateCount": 10.64,
+    "meanClassicalVerificationUnits": 10.64,
+    "meanGroverMarkingUnitsLowerBound": 7.13,
+    "groverWinsFraction": 0.6133,
+    "interpretation": "Toy lower-bound cost model still ignores circuit depth/fault tolerance; classical verification remains the referee."
+  }
+}

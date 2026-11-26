@@ -1,0 +1,574 @@
+{
+  "status": "completed",
+  "iteration": 100,
+  "max_iterations": 100,
+  "cat_coherence": 47.70000000000028,
+  "immortal_uptime": 100.0,
+  "global_bootstrap_multiplier": 11.049999999999999,
+  "agents": [
+    {
+      "id": "Agent-1",
+      "power_level": 62.705976445637106,
+      "state": "ascended",
+      "evasions": 40,
+      "entangled_with": "Agent-63",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-2",
+      "power_level": 62.29940046467153,
+      "state": "ascended",
+      "evasions": 43,
+      "entangled_with": "Agent-47",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-3",
+      "power_level": 66.36354364424531,
+      "state": "ascended",
+      "evasions": 38,
+      "entangled_with": "Agent-44",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-4",
+      "power_level": 60.31966371876109,
+      "state": "ascended",
+      "evasions": 48,
+      "entangled_with": "Agent-31",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-5",
+      "power_level": 60.51623315336863,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-58",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-6",
+      "power_level": 61.48931783421327,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-63",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-7",
+      "power_level": 60.77840324511066,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-12",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-8",
+      "power_level": 65.05015059875824,
+      "state": "ascended",
+      "evasions": 38,
+      "entangled_with": "Agent-43",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-9",
+      "power_level": 62.33385715685804,
+      "state": "ascended",
+      "evasions": 47,
+      "entangled_with": "Agent-10",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-10",
+      "power_level": 60.259094365253226,
+      "state": "ascended",
+      "evasions": 42,
+      "entangled_with": "Agent-9",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-11",
+      "power_level": 62.83868085623814,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-19",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-12",
+      "power_level": 61.8620590433495,
+      "state": "ascended",
+      "evasions": 48,
+      "entangled_with": "Agent-7",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-13",
+      "power_level": 62.485167181438875,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-63",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-14",
+      "power_level": 60.088114662376746,
+      "state": "ascended",
+      "evasions": 47,
+      "entangled_with": "Agent-56",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-15",
+      "power_level": 61.92721075943768,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-16",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-16",
+      "power_level": 62.94984390214039,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-15",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-17",
+      "power_level": 60.56534523835483,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-33",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-18",
+      "power_level": 62.03325137961073,
+      "state": "ascended",
+      "evasions": 47,
+      "entangled_with": "Agent-26",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-19",
+      "power_level": 60.91677968622083,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-11",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-20",
+      "power_level": 61.196526553236005,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-65",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-21",
+      "power_level": 61.128034284826036,
+      "state": "ascended",
+      "evasions": 49,
+      "entangled_with": "Agent-27",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-22",
+      "power_level": 61.204947539087996,
+      "state": "ascended",
+      "evasions": 37,
+      "entangled_with": "Agent-16",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-23",
+      "power_level": 62.49416915356021,
+      "state": "ascended",
+      "evasions": 46,
+      "entangled_with": "Agent-45",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-24",
+      "power_level": 60.022707093253494,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-15",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-25",
+      "power_level": 64.86170090594209,
+      "state": "ascended",
+      "evasions": 37,
+      "entangled_with": "Agent-5",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-26",
+      "power_level": 60.9759130832177,
+      "state": "ascended",
+      "evasions": 42,
+      "entangled_with": "Agent-18",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-27",
+      "power_level": 61.138723190822276,
+      "state": "ascended",
+      "evasions": 50,
+      "entangled_with": "Agent-30",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-28",
+      "power_level": 62.0574118599955,
+      "state": "ascended",
+      "evasions": 42,
+      "entangled_with": "Agent-67",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-29",
+      "power_level": 61.44257041763991,
+      "state": "ascended",
+      "evasions": 42,
+      "entangled_with": "Agent-33",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-30",
+      "power_level": 62.40310653747657,
+      "state": "ascended",
+      "evasions": 48,
+      "entangled_with": "Agent-15",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-31",
+      "power_level": 60.333054796089314,
+      "state": "ascended",
+      "evasions": 47,
+      "entangled_with": "Agent-24",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-32",
+      "power_level": 62.79818722719844,
+      "state": "ascended",
+      "evasions": 39,
+      "entangled_with": "Agent-7",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-33",
+      "power_level": 60.083860818268235,
+      "state": "ascended",
+      "evasions": 42,
+      "entangled_with": "Agent-20",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-34",
+      "power_level": 63.26648322123564,
+      "state": "ascended",
+      "evasions": 32,
+      "entangled_with": "Agent-48",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-35",
+      "power_level": 62.38241252755862,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-16",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-36",
+      "power_level": 61.23801189704812,
+      "state": "ascended",
+      "evasions": 39,
+      "entangled_with": "Agent-9",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-37",
+      "power_level": 60.59783619658674,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-45",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-38",
+      "power_level": 62.99623651118305,
+      "state": "ascended",
+      "evasions": 47,
+      "entangled_with": "Agent-48",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-39",
+      "power_level": 60.26725992118779,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-36",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-40",
+      "power_level": 61.26957585199567,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-41",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-41",
+      "power_level": 60.156491100343885,
+      "state": "ascended",
+      "evasions": 39,
+      "entangled_with": "Agent-40",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-42",
+      "power_level": 60.23500290798195,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-54",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-43",
+      "power_level": 60.73890462154675,
+      "state": "ascended",
+      "evasions": 40,
+      "entangled_with": "Agent-8",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-44",
+      "power_level": 61.22491747199647,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-3",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-45",
+      "power_level": 60.98996206212024,
+      "state": "ascended",
+      "evasions": 37,
+      "entangled_with": "Agent-23",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-46",
+      "power_level": 62.48184758605412,
+      "state": "ascended",
+      "evasions": 40,
+      "entangled_with": "Agent-44",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-47",
+      "power_level": 62.637060128681156,
+      "state": "ascended",
+      "evasions": 51,
+      "entangled_with": "Agent-2",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-48",
+      "power_level": 61.54063805210714,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-38",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-49",
+      "power_level": 60.266386625969474,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-5",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-50",
+      "power_level": 61.131983873200106,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-26",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-51",
+      "power_level": 62.02745832895859,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-15",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-52",
+      "power_level": 61.157723642679514,
+      "state": "ascended",
+      "evasions": 40,
+      "entangled_with": "Agent-58",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-53",
+      "power_level": 61.316252827069086,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-59",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-54",
+      "power_level": 60.56592736515859,
+      "state": "ascended",
+      "evasions": 42,
+      "entangled_with": "Agent-62",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-55",
+      "power_level": 61.06363923768991,
+      "state": "ascended",
+      "evasions": 36,
+      "entangled_with": "Agent-33",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-56",
+      "power_level": 61.46277505074058,
+      "state": "ascended",
+      "evasions": 47,
+      "entangled_with": "Agent-14",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-57",
+      "power_level": 61.63308938214157,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-32",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-58",
+      "power_level": 61.118114436686845,
+      "state": "ascended",
+      "evasions": 49,
+      "entangled_with": "Agent-5",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-59",
+      "power_level": 60.85782128842647,
+      "state": "ascended",
+      "evasions": 46,
+      "entangled_with": "Agent-53",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-60",
+      "power_level": 62.2250217453674,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-18",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-61",
+      "power_level": 60.019942858947694,
+      "state": "ascended",
+      "evasions": 38,
+      "entangled_with": "Agent-26",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-62",
+      "power_level": 62.56519881354279,
+      "state": "ascended",
+      "evasions": 45,
+      "entangled_with": "Agent-54",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-63",
+      "power_level": 62.01979196026059,
+      "state": "ascended",
+      "evasions": 37,
+      "entangled_with": "Agent-6",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-64",
+      "power_level": 60.27712859517502,
+      "state": "ascended",
+      "evasions": 38,
+      "entangled_with": "Agent-66",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-65",
+      "power_level": 61.05452659249504,
+      "state": "ascended",
+      "evasions": 51,
+      "entangled_with": "Agent-20",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-66",
+      "power_level": 60.95752191377267,
+      "state": "ascended",
+      "evasions": 41,
+      "entangled_with": "Agent-21",
+      "respawn_timer": 0
+    },
+    {
+      "id": "Agent-67",
+      "power_level": 61.18412131684781,
+      "state": "ascended",
+      "evasions": 44,
+      "entangled_with": "Agent-20",
+      "respawn_timer": 0
+    }
+  ],
+  "logs": [
+    "\ud83c\udfc1 Eternity Sparring Match Complete. Good game, everyone!",
+    "\ud83d\udc51 Agent-15 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-14 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-65 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-47 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-58 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-44 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-38 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-21 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-18 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-9 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-7 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-4 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-54 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-53 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-27 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-12 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-40 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-30 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-16 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-63 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-48 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-35 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-24 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-23 reached Grandmaster Ascension!",
+    "\ud83d\udc51 Agent-19 reached Grandmaster Ascension!"
+  ]
+}

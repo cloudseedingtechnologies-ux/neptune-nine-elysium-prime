@@ -1,0 +1,8 @@
+{
+  "name": "neptune-elysium-prime",
+  "description": "Open source Baofeng radio programming, real-time SDR waterfall, Clay Mathematics Millennium Prize Problems solver (Navier-Stokes, Riemann Hypothesis, Yang-Mills, P vs NP, BSD, Poincaré), NVIDIA CUDA-Rust GPU kernels (cuda-oxide SIMT & cutile-rs Tile), recursive GPU-to-Cloud TPU comms, and Gemini orchestration for Debian 12, ASUS Z690, and RTX 3090.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

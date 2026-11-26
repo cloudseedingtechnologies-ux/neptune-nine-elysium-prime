@@ -1,0 +1,23 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_V164_NEON_SHOR_INTAKE_2026-11-23.tgz",
+ "archive_sha256": "212370985ef5b16a92cc43e200cd48657e8f73c49e726218f24baf13d2d6fea6",
+ "archive_bytes": 329674,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (100)",
+ "replay": {
+  "status": "PASS",
+  "neon_replay_identical": true,
+  "exact_rates_case0_identical": true,
+  "montgomery_mutants_recorded": true,
+  "plants_all_caught": true
+ },
+ "status": "PASS",
+ "receipt_time": "2026-11-23 21:21:12 PST",
+ "scratch": "~/projects/qforge-atlas/external/v164-neon-shor-intake-2026-11-23/seal/scratch/CHARMANDER_V164_NEON_SHOR_INTAKE_2026-11-23_receipt_av1k0bdo (left in place; no rm)"
+}

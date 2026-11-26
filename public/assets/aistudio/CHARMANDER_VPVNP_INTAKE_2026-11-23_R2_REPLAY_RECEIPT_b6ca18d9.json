@@ -1,0 +1,27 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_VPVNP_INTAKE_2026-11-23_R2.tgz",
+ "archive_sha256": "30b220d611f7b634c4776707bef9de01095846ffe21eff9b7e7e61a8282022ff",
+ "archive_bytes": 2035268,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (372)",
+ "replay": {
+  "status": "PASS",
+  "lines": [
+   "PASS paper_sha",
+   "PASS tokens_and_statement_equality",
+   "PASS circ_check_mutation",
+   "PASS bound_thresholds",
+   "REPLAY ALL PASS"
+  ],
+  "err": ""
+ },
+ "status": "PASS",
+ "receipt_time": "2026-11-23 23:16:35 PST",
+ "scratch": "~/projects/qforge-atlas/external/vpvnp-intake-2026-11-23/seal/scratch/CHARMANDER_VPVNP_INTAKE_2026-11-23_R2_receipt_k49d93ie (left in place; no rm)"
+}

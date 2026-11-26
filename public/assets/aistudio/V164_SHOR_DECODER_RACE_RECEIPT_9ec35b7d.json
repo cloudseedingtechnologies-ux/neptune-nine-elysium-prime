@@ -1,0 +1,168 @@
+{
+  "FINITE_EXPERIMENT": true,
+  "is_classical_simulation": true,
+  "quantum_credit": "none (classical simulation)",
+  "schema": "qforge.shor_v164_decoder_race.v1",
+  "montgomery_u64_verification": {
+    "montgomery_u64_tests_passed": 1000,
+    "zero_division_exact": true
+  },
+  "decoder_race_summary": {
+    "ideal_p0": {
+      "aggregate": {
+        "CF_mult8": {
+          "overall_rate_pct": 7.08,
+          "avg_modexps_per_shot": 14.62,
+          "total_wall_s": 0.018
+        },
+        "Quaspy_B8_style": {
+          "overall_rate_pct": 17.04,
+          "avg_modexps_per_shot": 19.14,
+          "total_wall_s": 0.083
+        },
+        "Hybrid_L4_H1": {
+          "overall_rate_pct": 59.46,
+          "avg_modexps_per_shot": 60.4,
+          "total_wall_s": 0.161
+        }
+      },
+      "anchor_N143": {
+        "N": 143,
+        "a": 2,
+        "m": 16,
+        "CF_mult8": {
+          "rate_pct": 10.25,
+          "avg_modexps": 11.47,
+          "wall_s": 0.0022
+        },
+        "Quaspy_B8_style": {
+          "rate_pct": 21.75,
+          "avg_modexps": 13.38,
+          "wall_s": 0.011
+        },
+        "Hybrid_L4_H1": {
+          "rate_pct": 74.25,
+          "avg_modexps": 33.5,
+          "wall_s": 0.0175
+        }
+      }
+    },
+    "noisy_p0.01": {
+      "aggregate": {
+        "CF_mult8": {
+          "overall_rate_pct": 8.17,
+          "avg_modexps_per_shot": 15.05,
+          "total_wall_s": 0.019
+        },
+        "Quaspy_B8_style": {
+          "overall_rate_pct": 17.83,
+          "avg_modexps_per_shot": 20.01,
+          "total_wall_s": 0.088
+        },
+        "Hybrid_L4_H1": {
+          "overall_rate_pct": 59.46,
+          "avg_modexps_per_shot": 61.25,
+          "total_wall_s": 0.164
+        }
+      },
+      "anchor_N143": {
+        "N": 143,
+        "a": 2,
+        "m": 16,
+        "CF_mult8": {
+          "rate_pct": 10.25,
+          "avg_modexps": 11.83,
+          "wall_s": 0.0025
+        },
+        "Quaspy_B8_style": {
+          "rate_pct": 22.5,
+          "avg_modexps": 14.19,
+          "wall_s": 0.0115
+        },
+        "Hybrid_L4_H1": {
+          "rate_pct": 74.25,
+          "avg_modexps": 33.99,
+          "wall_s": 0.0179
+        }
+      }
+    },
+    "noisy_p0.03": {
+      "aggregate": {
+        "CF_mult8": {
+          "overall_rate_pct": 9.38,
+          "avg_modexps_per_shot": 16.01,
+          "total_wall_s": 0.021
+        },
+        "Quaspy_B8_style": {
+          "overall_rate_pct": 18.67,
+          "avg_modexps_per_shot": 22.29,
+          "total_wall_s": 0.095
+        },
+        "Hybrid_L4_H1": {
+          "overall_rate_pct": 60.42,
+          "avg_modexps_per_shot": 62.88,
+          "total_wall_s": 0.17
+        }
+      },
+      "anchor_N143": {
+        "N": 143,
+        "a": 2,
+        "m": 16,
+        "CF_mult8": {
+          "rate_pct": 11.75,
+          "avg_modexps": 12.41,
+          "wall_s": 0.0024
+        },
+        "Quaspy_B8_style": {
+          "rate_pct": 22.75,
+          "avg_modexps": 15.28,
+          "wall_s": 0.0123
+        },
+        "Hybrid_L4_H1": {
+          "rate_pct": 72.0,
+          "avg_modexps": 34.43,
+          "wall_s": 0.0192
+        }
+      }
+    },
+    "neg_control_scrambled": {
+      "aggregate": {
+        "CF_mult8": {
+          "overall_rate_pct": 16.88,
+          "avg_modexps_per_shot": 19.81,
+          "total_wall_s": 0.027
+        },
+        "Quaspy_B8_style": {
+          "overall_rate_pct": 23.04,
+          "avg_modexps_per_shot": 28.88,
+          "total_wall_s": 0.117
+        },
+        "Hybrid_L4_H1": {
+          "overall_rate_pct": 63.33,
+          "avg_modexps_per_shot": 69.59,
+          "total_wall_s": 0.188
+        }
+      },
+      "anchor_N143": {
+        "N": 143,
+        "a": 2,
+        "m": 16,
+        "CF_mult8": {
+          "rate_pct": 19.0,
+          "avg_modexps": 14.51,
+          "wall_s": 0.0034
+        },
+        "Quaspy_B8_style": {
+          "rate_pct": 20.25,
+          "avg_modexps": 20.46,
+          "wall_s": 0.0155
+        },
+        "Hybrid_L4_H1": {
+          "rate_pct": 72.0,
+          "avg_modexps": 39.45,
+          "wall_s": 0.0206
+        }
+      }
+    }
+  }
+}

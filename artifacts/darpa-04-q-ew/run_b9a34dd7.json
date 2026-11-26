@@ -1,0 +1,10 @@
+{
+    "agent": "darpa-04-q-ew",
+    "mission": "DARPA 04: Cognitive EW Quantum Phase Cancellation",
+    "elapsed_s": 0.3033177852630615,
+    "hash": "b9a34dd7c8897c359c9ff6a879d24cdf122da6f711e97a24c482a4d6792290e6",
+    "results": {
+        "cognitive_ew_quantum": "RESOLVED_VIA_ORIGIN_PENNYLANE",
+        "final_capacity_bps": 134074
+    }
+}

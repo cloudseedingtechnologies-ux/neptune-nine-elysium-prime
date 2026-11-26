@@ -1,0 +1,21 @@
+# cloudbuild.yaml
+# Builds and pushes the Constellation upgrade runner to Artifact Registry.
+# Required substitutions:
+#   _REGION: e.g. us-central1
+#   _REPOSITORY: Artifact Registry Docker repo name
+#   _IMAGE: image name, e.g. constellation-upgrade-runner
+
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/${_IMAGE}:$SHORT_SHA
+      - .
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/${_IMAGE}:$SHORT_SHA
+
+images:
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/${_IMAGE}:$SHORT_SHA

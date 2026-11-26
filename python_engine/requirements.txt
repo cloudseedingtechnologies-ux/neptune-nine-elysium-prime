@@ -1,0 +1,13 @@
+pyserial==3.5
+websockets==12.0
+aiohttp==3.9.3
+numpy==1.26.4
+scipy==1.12.0
+pyrtlsdr==0.2.93
+cupy-cuda12x==13.0.0 # Enabled for RTX 3080 Ti (CUDA 12.x)
+chirp==20240224 # Chirp python library for Baofeng programming
+pennylane==0.35.1
+pennylane-lightning==0.35.1
+websockets==12.0
+aiohttp==3.9.3
+# Sync

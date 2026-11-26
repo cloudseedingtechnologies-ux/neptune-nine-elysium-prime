@@ -1,0 +1,27 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_VPVNP_INTAKE_2026-11-23.tgz",
+ "archive_sha256": "6703c88976ad1f759d5aced1076a201637a360d1b9fb0afb998c882116fb9ed0",
+ "archive_bytes": 2034805,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (372)",
+ "replay": {
+  "status": "FAIL",
+  "lines": [
+   "PASS paper_sha",
+   "PASS tokens_and_statement_equality",
+   "PASS circ_check_mutation",
+   "FAIL bound_thresholds",
+   "REPLAY FAIL"
+  ],
+  "err": "/projects/qforge-atlas/external/vpvnp-intake-2026-11-23/seal/scratch/CHARMANDER_VPVNP_INTAKE_2026-11-23_receipt_1mj40tpw/x/CHARMANDER_VPVNP_INTAKE_2026-11-23/replay_out/../replay/r2_bound_thresholds.py\", line 3, in <module>\n    import mpmath as mp, json\nModuleNotFoundError: No module named 'mpmath'\n"
+ },
+ "status": "FAIL",
+ "receipt_time": "2026-11-23 23:16:19 PST",
+ "scratch": "~/projects/qforge-atlas/external/vpvnp-intake-2026-11-23/seal/scratch/CHARMANDER_VPVNP_INTAKE_2026-11-23_receipt_1mj40tpw (left in place; no rm)"
+}

@@ -1,0 +1,486 @@
+{
+  "status": "PASS",
+  "packets": [
+    {
+      "file": "QFORGE_NEON_CATCHUP_2026-11-23.zip",
+      "sha256": "8bd1ec72c106d169c59e3a8c6125d05e2ff06b3531f5da0d7a8fc4589d00d696",
+      "bytes": 68967,
+      "payload_files": 9,
+      "crc": "PASS",
+      "manifest": "PASS",
+      "fresh_extraction": "PASS",
+      "kind": "external",
+      "version_rows": 162,
+      "artifact_locators": 1112
+    },
+    {
+      "file": "NEON_COMPACT_SECTOR_LAB_2026-11-23.zip",
+      "sha256": "f1f7d4589724260e0b55138fd6a78de6a8e17017239759787d7d68017aa10cbe",
+      "bytes": 103865,
+      "payload_files": 20,
+      "crc": "PASS",
+      "manifest": "PASS",
+      "fresh_extraction": "PASS",
+      "kind": "polish",
+      "gpu_plan": "PASS_PLAN_ONLY",
+      "gpu_offline_compile": {
+        "status": "PASS_OFFLINE_COMPILE_ONLY",
+        "source_sha256": "c8278f1c93cc77d58e31db0648f680a3d87496e64330463c584945d5c6ac5db4",
+        "nvrtc": [
+          12,
+          8
+        ],
+        "library_sha256": "43731e24cd89e3749826304f304e8aa11fbecf1188715271b1f5018d6212b5e6",
+        "results": [
+          {
+            "architecture": "compute_86",
+            "format": "PTX",
+            "bytes": 34269,
+            "sha256": "ed51ffbc99e74d768399061729cc37b99f536c7938e59a931d8b978b0df28576",
+            "options": [
+              "-std=c++14",
+              "--fmad=false",
+              "--prec-div=true",
+              "--prec-sqrt=true",
+              "--gpu-architecture=compute_86"
+            ],
+            "compiler_log": "",
+            "entries": [
+              "lookup_compact",
+              "apply_compact"
+            ]
+          },
+          {
+            "architecture": "sm_86",
+            "format": "CUBIN",
+            "bytes": 36968,
+            "sha256": "5e55ea773ff62c2fa037c7ac1facfe3a069fc63f440c31cd766f7c010aa945c5",
+            "options": [
+              "-std=c++14",
+              "--fmad=false",
+              "--prec-div=true",
+              "--prec-sqrt=true",
+              "--gpu-architecture=sm_86"
+            ],
+            "compiler_log": ""
+          }
+        ],
+        "gpu_executed": false,
+        "module_loaded_on_device": false
+      },
+      "cpu_replay": {
+        "status": "PASS_FROZEN_CPU_REPLAY",
+        "source_manifest_sha256": "11e42779493f9221e7f9b8ec13c7ed2c7ecc46bc4aa341335603ee21ff0d2413",
+        "python": "3.12.14",
+        "records": [
+          {
+            "kind": "controls",
+            "seconds": 1.5960202210003445,
+            "mode": 0,
+            "tests": 24,
+            "failures": 0,
+            "errors": 0
+          },
+          {
+            "kind": "exact_crossing",
+            "seconds": 28.87616486700017,
+            "mode": 0,
+            "rows": [
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 8,
+                "g": [
+                  [
+                    258263,
+                    1048576
+                  ],
+                  [
+                    32283,
+                    131072
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              },
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 10,
+                "g": [
+                  [
+                    128185,
+                    524288
+                  ],
+                  [
+                    256371,
+                    1048576
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              },
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 12,
+                "g": [
+                  [
+                    2042535,
+                    8388608
+                  ],
+                  [
+                    2042543,
+                    8388608
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              },
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 14,
+                "g": [
+                  [
+                    2037405,
+                    8388608
+                  ],
+                  [
+                    2037413,
+                    8388608
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              }
+            ]
+          },
+          {
+            "kind": "controls",
+            "seconds": 2.0987633029999415,
+            "mode": 1,
+            "tests": 24,
+            "failures": 0,
+            "errors": 0
+          },
+          {
+            "kind": "exact_crossing",
+            "seconds": 29.30797352799982,
+            "mode": 1,
+            "rows": [
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 8,
+                "g": [
+                  [
+                    258263,
+                    1048576
+                  ],
+                  [
+                    32283,
+                    131072
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              },
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 10,
+                "g": [
+                  [
+                    128185,
+                    524288
+                  ],
+                  [
+                    256371,
+                    1048576
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              },
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 12,
+                "g": [
+                  [
+                    2042535,
+                    8388608
+                  ],
+                  [
+                    2042543,
+                    8388608
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              },
+              {
+                "status": "PASS_CERTIFIED_SMALL_BLOCK_CROSSING_EXISTS",
+                "n": 14,
+                "g": [
+                  [
+                    2037405,
+                    8388608
+                  ],
+                  [
+                    2037413,
+                    8388608
+                  ]
+                ],
+                "width": [
+                  1,
+                  1048576
+                ],
+                "endpoint_spin_identification": [
+                  0,
+                  1
+                ],
+                "uniqueness": false,
+                "model": "periodic spin-1/2 J1=1 J1-J2 ring; specified k/P blocks",
+                "global_spectrum_ordering": false,
+                "thermodynamic_limit": false
+              }
+            ]
+          }
+        ],
+        "compiled_cuda": false,
+        "executed_gpu": false,
+        "installed": false,
+        "rigorous_N28_crossing": false
+      },
+      "device_execution": false
+    },
+    {
+      "file": "QFORGE_PRIVATE_ORIGINALS_2026-11-23.zip",
+      "sha256": "421569d3d1f498c9b7af4b433006dede11fc4b7a4d19d87c6a4b8312c4c33e42",
+      "bytes": 105903,
+      "payload_files": 6,
+      "crc": "PASS",
+      "manifest": "PASS",
+      "fresh_extraction": "PASS",
+      "kind": "private_index"
+    }
+  ],
+  "external_messages_sent": false,
+  "live_install": false,
+  "separately_replayed_main_baseline": {
+    "file": "CREW_V162_FIT_FIRST_2026-11-09.tgz",
+    "sha256": "5f5f9410b61da51443c869caf94bb84947165e2d602d06b413935612ee19d027",
+    "replayed_from_fresh_extract": true,
+    "runs": [
+      {
+        "receipt_sha256": "e7b63ad8b5095538b112b82a3cd6d2e6edacee1e6063199d6b039aa901d1f9b0",
+        "V161_cards": 11,
+        "V161_jobs": 18,
+        "explicit_wave_controls": 16,
+        "fixed_root_cases": 46,
+        "full_sector_controls": 10,
+        "gpu_executed": false,
+        "large_solver_spill_bytes": 0,
+        "manifest_entries": 47,
+        "manifest_sha256": "4e273be4434273be8d832f4aba8bfdb0287b91322bbc2ca9f1b26427b5134015",
+        "negative_controls": 15,
+        "normal_and_opt_original_replay_status": [
+          "PASS",
+          "FAIL_EXPECTED_CORRUPT_GET_MISSED"
+        ],
+        "observed_mode": 0,
+        "phases": [
+          {
+            "phase": "intake",
+            "status": "PASS",
+            "stdout_sha256": "1ab38f642c1b9a03700b0c9b18a5d2eace28e7449c27f8ec0bd12565dddc8f9f",
+            "wall_seconds": 0.16471725599967613
+          },
+          {
+            "phase": "fixed_roots",
+            "status": "PASS",
+            "stdout_sha256": "6b6feeece0dcacf5d1245d4f438644acfad441f36b71e14fcf3e899b09938da6",
+            "wall_seconds": 0.7664785779998056
+          },
+          {
+            "phase": "branch_continuation",
+            "status": "PASS",
+            "stdout_sha256": "185eef44549aef89276c81e1ef5a81e17f7475ed71f3e876a374c4a499088efd",
+            "wall_seconds": 19.52337531000012
+          },
+          {
+            "phase": "v161_review",
+            "status": "PASS",
+            "stdout_sha256": "d13d21d53e53c75f633595f68cb61e298c004faeeee791590de371af68ea659d",
+            "wall_seconds": 4.631495652000012
+          },
+          {
+            "phase": "controls",
+            "status": "PASS",
+            "stdout_sha256": "70fca73779f11d5b84f33812c1af0fece9b54d765e2ad9c5176058ddb92e4bba",
+            "wall_seconds": 3.579248016999827
+          },
+          {
+            "phase": "recurrence_certificate",
+            "status": "PASS",
+            "stdout_sha256": "d4938330c13914b4443c25dd3188c4665688da59a51bbc9df171b96cd8ce09db",
+            "wall_seconds": 0.4176492980000148
+          },
+          {
+            "phase": "memory_model",
+            "status": "PASS",
+            "stdout_sha256": "7eeb82c5dbe322ab6fb703ea95835af73690d94dd293f8b6c281c4007b768ea8",
+            "wall_seconds": 0.06458045099998344
+          }
+        ],
+        "qpu_executed": false,
+        "sector_branch_paths": 6,
+        "status": "PASS",
+        "verified_slabs": 384
+      },
+      {
+        "receipt_sha256": "0e40ae0b28da45197cc0542f0d4c2af59da93e3b573a8e8571e177099aa89f16",
+        "V161_cards": 11,
+        "V161_jobs": 18,
+        "explicit_wave_controls": 16,
+        "fixed_root_cases": 46,
+        "full_sector_controls": 10,
+        "gpu_executed": false,
+        "large_solver_spill_bytes": 0,
+        "manifest_entries": 47,
+        "manifest_sha256": "4e273be4434273be8d832f4aba8bfdb0287b91322bbc2ca9f1b26427b5134015",
+        "negative_controls": 15,
+        "normal_and_opt_original_replay_status": [
+          "PASS",
+          "FAIL_EXPECTED_CORRUPT_GET_MISSED"
+        ],
+        "observed_mode": 1,
+        "phases": [
+          {
+            "phase": "intake",
+            "status": "PASS",
+            "stdout_sha256": "1ab38f642c1b9a03700b0c9b18a5d2eace28e7449c27f8ec0bd12565dddc8f9f",
+            "wall_seconds": 0.3153470720003497
+          },
+          {
+            "phase": "fixed_roots",
+            "status": "PASS",
+            "stdout_sha256": "999d4cade5b9a7b450381f7731d6917f1a1e0227e117dd3644a223edf5890300",
+            "wall_seconds": 1.2870754810001017
+          },
+          {
+            "phase": "branch_continuation",
+            "status": "PASS",
+            "stdout_sha256": "185eef44549aef89276c81e1ef5a81e17f7475ed71f3e876a374c4a499088efd",
+            "wall_seconds": 23.275770155999908
+          },
+          {
+            "phase": "v161_review",
+            "status": "PASS",
+            "stdout_sha256": "d13d21d53e53c75f633595f68cb61e298c004faeeee791590de371af68ea659d",
+            "wall_seconds": 4.431832382999801
+          },
+          {
+            "phase": "controls",
+            "status": "PASS",
+            "stdout_sha256": "12d4137165e914ee17b1008bb27a46073372f5af523381fd50e96bf0ccc36ab2",
+            "wall_seconds": 4.232814181999856
+          },
+          {
+            "phase": "recurrence_certificate",
+            "status": "PASS",
+            "stdout_sha256": "d4938330c13914b4443c25dd3188c4665688da59a51bbc9df171b96cd8ce09db",
+            "wall_seconds": 1.277250549999735
+          },
+          {
+            "phase": "memory_model",
+            "status": "PASS",
+            "stdout_sha256": "7eeb82c5dbe322ab6fb703ea95835af73690d94dd293f8b6c281c4007b768ea8",
+            "wall_seconds": 0.21513166700015063
+          }
+        ],
+        "qpu_executed": false,
+        "sector_branch_paths": 6,
+        "status": "PASS",
+        "verified_slabs": 384
+      }
+    ]
+  },
+  "development_notes": [
+    {
+      "phase": "first CPU harness attempt",
+      "status": "FAIL_REPAIRED",
+      "detail": "One assertion assumed packed and original prefixes have identical occupancies; the packed prefix is wider. Lease mock context setup also needed repair."
+    },
+    {
+      "phase": "first NVRTC harness attempt",
+      "status": "FAIL_REPAIRED",
+      "detail": "Python buffer constructor was called with the wrong signature. The frozen CUDA source compiled successfully with the repaired offline harness."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: trillium-pallas-optimization-job
+  namespace: default
+  labels:
+    app: constellation-tpu-optimizer
+    accelerator: tpu-v6e-trillium
+spec:
+  backoffLimit: 2
+  template:
+    metadata:
+      labels:
+        app: constellation-tpu-optimizer
+    spec:
+      restartPolicy: OnFailure
+      nodeSelector:
+        cloud.google.com/gke-tpu-accelerator: tpu-v6e-slice
+        cloud.google.com/gke-tpu-topology: 2x2
+      tolerations:
+        - key: "google.com/tpu"
+          operator: "Equal"
+          value: "present"
+          effect: "NoSchedule"
+      containers:
+        - name: jax-trillium-worker
+          image: us-central1-docker.pkg.dev/elysium-constellation-forge/constellation-trillium-kernels/pallas-optimizer:v1.0
+          command:
+            - "python3"
+            - "/workspace/cloud_upgrade_pack/trillium_pallas_optimizer.py"
+          resources:
+            limits:
+              google.com/tpu: "4"
+            requests:
+              google.com/tpu: "4"
+              cpu: "16"
+              memory: "64Gi"
+          env:
+            - name: JAX_PLATFORMS
+              value: "tpu"
+            - name: TPU_CHIPS_PER_HOST_BOUNDS
+              value: "2,2,1"
+            - name: LIBTPU_INIT_ARGS
+              value: "--xla_tpu_enable_async_collective_fusion=true --xla_tpu_enable_latency_hiding_scheduler=true"
+

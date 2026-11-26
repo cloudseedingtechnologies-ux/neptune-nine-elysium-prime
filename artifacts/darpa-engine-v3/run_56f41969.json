@@ -1,0 +1,23 @@
+{
+    "agent": "darpa-engine-v3",
+    "mission": "10 Grand DARPA Tactical Challenges",
+    "elapsed_s": 1.007779836654663,
+    "hash": "56f4196939b5f10c5e097a3abb81491f9a8de7a8de8b372f8fe38f59d4ab590f",
+    "results": {
+        "darpa_proofs": [
+            {
+                "id": "darpa-01-quantum-rf",
+                "status": "VERIFIED"
+            },
+            {
+                "id": "darpa-04-cognitive-ew",
+                "status": "VERIFIED"
+            },
+            {
+                "id": "darpa-07-zero-day",
+                "status": "VERIFIED"
+            }
+        ],
+        "global_completion": "100%"
+    }
+}

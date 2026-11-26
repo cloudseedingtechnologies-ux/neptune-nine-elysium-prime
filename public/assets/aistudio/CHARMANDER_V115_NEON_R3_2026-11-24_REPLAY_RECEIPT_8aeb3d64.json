@@ -1,0 +1,30 @@
+{
+ "schema": "charm-toolkit-replay-receipt.v1",
+ "archive": "CHARMANDER_V115_NEON_R3_2026-11-24.tgz",
+ "archive_sha256": "8e65553c7644400686329f923edc3d8a02e6b831630671483f193804f12bc74f",
+ "archive_bytes": 188887,
+ "work_copy_ok": true,
+ "deliveries": {
+  "/home/anthonyanthony/Downloads": true,
+  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
+  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+ },
+ "inner_hashes": "OK (317)",
+ "replay": {
+  "status": "PASS",
+  "checks": {
+   "r2": "PASS",
+   "fit_r3_reproduced": true,
+   "race_speedup": {
+    "30_S2": 6.65474056114343,
+    "32_S2": 4.6705019731126445
+   },
+   "race_equal": true,
+   "race_verdict_match": true,
+   "labels_ok": true
+  }
+ },
+ "status": "PASS",
+ "receipt_time": "2026-11-24 05:25:29 PST",
+ "scratch": "~/projects/qforge-atlas/external/v115-neon-intake-2026-11-23/seal/scratch/CHARMANDER_V115_NEON_R3_2026-11-24_receipt_iu8g8r3e (left in place; no rm)"
+}

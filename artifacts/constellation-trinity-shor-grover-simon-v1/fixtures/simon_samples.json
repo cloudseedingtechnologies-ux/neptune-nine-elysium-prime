@@ -1,0 +1,35 @@
+{
+  "idealMean": 8.6525,
+  "samplesSummary": [
+    {
+      "constraintNoise": 0,
+      "recoveryRate": 1.0,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.02,
+      "recoveryRate": 1.0,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.05,
+      "recoveryRate": 0.95,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.1,
+      "recoveryRate": 0.7917,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.15,
+      "recoveryRate": 0.5833,
+      "trials": 120
+    },
+    {
+      "constraintNoise": 0.2,
+      "recoveryRate": 0.425,
+      "trials": 120
+    }
+  ]
+}

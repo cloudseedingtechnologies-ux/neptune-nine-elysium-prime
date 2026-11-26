@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Neptune Elysium Baofeng SDR
+GenericName=Radio Programmer & DSP Waterfall
+Comment=Open source Baofeng UV-5R/BF-F8HP radio programmer & RTL-SDR waterfall on Debian 12 (ASUS Z690 / RTX 3090)
+Exec=bash -c "cd $(dirname %k) && ./launch.sh"
+Icon=radio
+Terminal=true
+Categories=HamRadio;Utility;Development;Science;
+StartupNotify=true
+Keywords=Baofeng;SDR;Radio;CHIRP;Ham;Waterfall;DSP;CUDA;

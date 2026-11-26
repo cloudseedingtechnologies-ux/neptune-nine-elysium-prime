@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=NEPTUNE Baofeng SDR
+GenericName=Radio Programmer & DSP Waterfall
+Comment=Open-source Baofeng radio programmer & CUDA RTL-SDR waterfall on ASUS Z690 & RTX 3090
+Exec=bash -c "cd $(dirname $(readlink -f %k))/.. && npm start"
+Icon=radio
+Terminal=true
+Type=Application
+Categories=Utility;HamRadio;Development;Science;
+Keywords=Baofeng;Radio;SDR;CUDA;RTX3090;Debian;
+StartupNotify=true

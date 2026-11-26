@@ -1,0 +1,32 @@
+{
+ "schema": "charmander-v161-replay-receipt.v1",
+ "archive": "CHARMANDER_V170_PEQUALNP_WAVE2_2026-11-25_R1.tgz",
+ "archive_sha256": "210f23b7d3d22b8642fa98596257ff1d0c5b82c6eaffb97ebefcdc7120465a50",
+ "archive_bytes": 2110452,
+ "deliveries": {
+  "Downloads": true,
+  "Downloads/Charmander_Bundles": true,
+  "Desktop/Charmander_Bundles": true
+ },
+ "work_copy_ok": true,
+ "inner_hashes": "OK (619)",
+ "restore": "restored 75 sources",
+ "replay": {
+  "status": "PASS",
+  "their_verifier_rerun": 0,
+  "their_all_checks": 0,
+  "check_logs": 0,
+  "checker_mutation": 0,
+  "scratch": "replay_scratch_1795595776929788539"
+ },
+ "cards": null,
+ "status": "PASS",
+ "guards": {
+  "clay_proof": 0,
+  "qpu": false,
+  "gpu_used_in_replay": false,
+  "rm_used": false
+ },
+ "receipt_pt": "2026-11-25 00:36:41 PST",
+ "scratch": "tmp dir left in place (no rm)"
+}

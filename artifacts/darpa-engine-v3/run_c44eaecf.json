@@ -1,0 +1,19 @@
+{
+    "agent": "darpa-engine-v3",
+    "mission": "10 Grand DARPA Tactical Challenges",
+    "elapsed_s": 0.6050717830657959,
+    "hash": "c44eaecffcd4c11442041a490c9eb7343526ffc1149d1cffaf1fd91da1ba4bb9",
+    "results": {
+        "darpa_proofs": [
+            {
+                "id": "darpa-01-quantum-rf",
+                "status": "VERIFIED"
+            },
+            {
+                "id": "darpa-07-zero-day",
+                "status": "VERIFIED"
+            }
+        ],
+        "global_completion": "100%"
+    }
+}

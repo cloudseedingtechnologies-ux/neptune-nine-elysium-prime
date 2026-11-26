@@ -1,0 +1,21 @@
+# ==============================================================================
+# NEPTUNE ELYSIUM PRIME • UDEV RULES FOR BAOFENG & RTL-SDR
+# Debian 12 Bookworm Non-Root Device Access
+# Target Hardware: ASUS Z690 | RTX 3090 | B-Tech PC03 Cable
+# ==============================================================================
+
+# B-Tech PC03 FTDI FT232R USB-to-Serial
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", MODE="0666", GROUP="dialout", SYMLINK+="baofeng_cable"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", MODE="0666", GROUP="dialout", SYMLINK+="ttyBaofeng"
+
+# Silicon Labs CP2102 / CP2104 USB-to-UART (Alternative B-Tech clones)
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE="0666", GROUP="dialout"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE="0666", GROUP="dialout"
+
+# WCH CH340 / CH341 USB-to-Serial
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", MODE="0666", GROUP="dialout"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", MODE="0666", GROUP="dialout"
+
+# RTL-SDR Blog v4 / v3 (Realtek RTL2832U + R828D / Rafael Micro R820T)
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", MODE="0666", GROUP="plugdev", SYMLINK+="rtl_sdr"
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2832", MODE="0666", GROUP="plugdev", SYMLINK+="rtl_sdr_generic"
