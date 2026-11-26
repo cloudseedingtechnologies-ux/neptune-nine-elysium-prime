@@ -367,7 +367,10 @@ def run_comprehensive_test_suite():
     print(f"TEST SUITE COMPLETE: {passed}/{total} MODULES PASSED in {elapsed_total:.2f} ms")
     if passed == total:
         print("RESULT: ALL 16 CORE SYSTEMS, V163-V170, PMLL-SYNC GEMINI 4, DR. Q PMLL, QHL 2611 & ULTIMATE SHOR VERIFIED ★★★")
+    else:
+        print(f"RESULT: {total - passed} MODULE(S) FAILED — exiting non-zero (fail-closed)")
     print("=" * 75 + "\n")
+    return 0 if passed == total else 1
 
 
 def main():
@@ -433,7 +436,7 @@ def main():
     print_banner()
 
     if args.command == "test-all" or args.command is None:
-        run_comprehensive_test_suite()
+        sys.exit(run_comprehensive_test_suite())
     elif args.command == "hardware":
         check_hardware_environment()
     elif args.command == "attention":

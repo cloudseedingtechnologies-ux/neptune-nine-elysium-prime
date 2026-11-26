@@ -16,7 +16,7 @@ import { crewRouter } from "./server/routes/crew";
 import { algorithmsRouter } from "./server/routes/algorithms";
 import http from "http";
 import fs from "fs";
-import { exec } from "child_process";
+import { execFile } from "child_process";
 
 async function startServer() {
   const app = express();
@@ -199,7 +199,7 @@ async function startServer() {
 
   // API: Trigger Offline Handover Verification Test
   app.post("/api/handover/run-test", (req, res) => {
-    exec("python3 python_engine/neptune_cli.py test-all", { cwd: process.cwd() }, (err: any, stdout: string, stderr: string) => {
+    execFile("python3", ["python_engine/neptune_cli.py", "test-all"], { cwd: process.cwd(), timeout: 300000 }, (err: any, stdout: string, stderr: string) => {
       res.json({
         success: !err,
         stdout,
@@ -211,7 +211,7 @@ async function startServer() {
 
   // API: Regenerate Handover Package
   app.post("/api/handover/export", (req, res) => {
-    exec("python3 scripts/export_deepmind_handover.py", { cwd: process.cwd() }, (err: any, stdout: string, stderr: string) => {
+    execFile("python3", ["scripts/export_deepmind_handover.py"], { cwd: process.cwd(), timeout: 300000 }, (err: any, stdout: string, stderr: string) => {
       res.json({
         success: !err,
         stdout,
@@ -223,8 +223,8 @@ async function startServer() {
 
   // API: Run Live V162 -> V163 Fit-First Verifier in Normal & Optimized (-O) Python
   app.post("/api/handover/verify-v162", (req, res) => {
-    exec("python3 python_engine/qforge_v162_fit_first_engine.py", { cwd: process.cwd() }, (err1: any, stdoutNormal: string) => {
-      exec("python3 -O python_engine/qforge_v162_fit_first_engine.py", { cwd: process.cwd() }, (err2: any, stdoutOpt: string) => {
+    execFile("python3", ["python_engine/qforge_v162_fit_first_engine.py"], { cwd: process.cwd(), timeout: 120000 }, (err1: any, stdoutNormal: string) => {
+      execFile("python3", ["-O", "python_engine/qforge_v162_fit_first_engine.py"], { cwd: process.cwd(), timeout: 120000 }, (err2: any, stdoutOpt: string) => {
         try {
           const normalReport = JSON.parse(stdoutNormal);
           const optReport = JSON.parse(stdoutOpt);

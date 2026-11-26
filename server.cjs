@@ -5830,7 +5830,7 @@ function runLargeEquationCrucible() {
       targetGpu: "NVIDIA GeForce RTX 3090 (24GB GDDR6X, 10496 CUDA Cores, 328 Tensor Cores)",
       motherboard: "ASUS Prime Z690-P DDR5 (6000 MT/s PCIe 5.0 Bus)",
       osEnvironment: "Debian 12 Bookworm (x86_64, Linux 6.1 Kernel)",
-      pythonVenv: "/home/user/constellation_venv (PEP 668 Protected)",
+      pythonVenv: "<LOCAL_HOST_WORKSPACE>/constellation_venv (PEP 668 Protected)",
       vramAllocatedMb: 2180,
       vramTotalMb: 24576,
       vramFreeMb: 22396,

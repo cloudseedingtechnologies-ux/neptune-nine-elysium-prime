@@ -1,10 +1,9 @@
 import express from 'express';
 import fs from 'fs';
 import path from 'path';
-import { exec, execFile } from 'child_process';
+import { execFile } from 'child_process';
 import { promisify } from 'util';
 
-const execAsync = promisify(exec);
 const execFileAsync = promisify(execFile);
 export const algorithmsRouter = express.Router();
 
@@ -2432,7 +2431,7 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 1. Run the 26-Equation A-Z Crucible live in Python
   try {
     const t0 = Date.now();
-    const { stdout } = await execAsync('python3 python_engine/legacy_archive/large_equation_crucible.py', {
+    const { stdout } = await execFileAsync('python3', ['python_engine/legacy_archive/large_equation_crucible.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2468,7 +2467,7 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 2. Run the 7-Module Offline Core Suite (neptune_cli.py test-all)
   try {
     const t0 = Date.now();
-    const { stdout } = await execAsync('python3 python_engine/neptune_cli.py test-all', {
+    const { stdout } = await execFileAsync('python3', ['python_engine/neptune_cli.py', 'test-all'], {
       cwd: process.cwd(),
       timeout: 10000
     });
@@ -2504,7 +2503,7 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 3. Run PQC & Quantum Hybrid Runner
   try {
     const t0 = Date.now();
-    const { stdout } = await execAsync('python3 python_engine/grand_algorithms/pqc_hybrid/pqc_hybrid_runner.py', {
+    const { stdout } = await execFileAsync('python3', ['python_engine/grand_algorithms/pqc_hybrid/pqc_hybrid_runner.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2539,7 +2538,7 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 4. Run Constellation Proof Foundry (SAT, Petersen, Riemann v17, Euler Controls)
   try {
     const t0 = Date.now();
-    const { stdout } = await execAsync('python3 python_engine/grand_algorithms/proof_foundry/grand_challenge_runner.py --all', {
+    const { stdout } = await execFileAsync('python3', ['python_engine/grand_algorithms/proof_foundry/grand_challenge_runner.py', '--all'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2575,11 +2574,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 5. Run Q-Forge V162 -> V163 Fit-First & 40/64-Spin Bethe Suite in BOTH normal and -O Python
   try {
     const t0 = Date.now();
-    const { stdout: outNormal } = await execAsync('python3 python_engine/qforge_v162_fit_first_engine.py', {
+    const { stdout: outNormal } = await execFileAsync('python3', ['python_engine/qforge_v162_fit_first_engine.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
-    const { stdout: outOpt } = await execAsync('python3 -O python_engine/qforge_v162_fit_first_engine.py', {
+    const { stdout: outOpt } = await execFileAsync('python3', ['-O', 'python_engine/qforge_v162_fit_first_engine.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2616,11 +2615,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 6. Run 2026 Riemann Frontier & Argon-Hydrogen Suite (Connes, Guth-Maynard, Li, Argon Heat-Flow, Hydrogen Laguerre, Tomodovodoo Lean 4)
   try {
     const t0 = Date.now();
-    const { stdout: rhNormal } = await execAsync('python3 python_engine/riemann_frontier_suite.py', {
+    const { stdout: rhNormal } = await execFileAsync('python3', ['python_engine/riemann_frontier_suite.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
-    const { stdout: rhOpt } = await execAsync('python3 -O python_engine/riemann_frontier_suite.py', {
+    const { stdout: rhOpt } = await execFileAsync('python3', ['-O', 'python_engine/riemann_frontier_suite.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2657,11 +2656,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 7. Verify Aurora Seven Wonders (`seven-wonders.pdf`) Peer-Review Audit & 6-Pillar Functional Salvage Suite
   try {
     const t0 = Date.now();
-    const { stdout: auNormal } = await execAsync('python3 python_engine/aurora_seven_wonders_audit.py', {
+    const { stdout: auNormal } = await execFileAsync('python3', ['python_engine/aurora_seven_wonders_audit.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
-    const { stdout: auOpt } = await execAsync('python3 -O python_engine/aurora_seven_wonders_audit.py', {
+    const { stdout: auOpt } = await execFileAsync('python3', ['-O', 'python_engine/aurora_seven_wonders_audit.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2702,11 +2701,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 8. Run Gemini 4 Neon Ultra-Audit (6 Upgraded Pillars + 68-File 0-Assert AST) in BOTH normal and -O Python
   try {
     const t0 = Date.now();
-    const { stdout: neonNormal } = await execAsync('python3 python_engine/neon_ultra_auditor.py', {
+    const { stdout: neonNormal } = await execFileAsync('python3', ['python_engine/neon_ultra_auditor.py'], {
       cwd: process.cwd(),
       timeout: 10000
     });
-    const { stdout: neonOpt } = await execAsync('python3 -O python_engine/neon_ultra_auditor.py', {
+    const { stdout: neonOpt } = await execFileAsync('python3', ['-O', 'python_engine/neon_ultra_auditor.py'], {
       cwd: process.cwd(),
       timeout: 10000
     });
@@ -2756,11 +2755,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 10. Run Charmander V165 Frontier Synthesis (Shor Cal-LCM, Spin J1-J2 Sylvester/Cheb, VP/VNP 5-Mutant, Starlight 10-Plant) in BOTH normal and -O Python
   try {
     const t0 = Date.now();
-    const { stdout: v165Normal } = await execAsync('python3 python_engine/charmander_v165_frontier.py', {
+    const { stdout: v165Normal } = await execFileAsync('python3', ['python_engine/charmander_v165_frontier.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
-    const { stdout: v165Opt } = await execAsync('python3 -O python_engine/charmander_v165_frontier.py', {
+    const { stdout: v165Opt } = await execFileAsync('python3', ['-O', 'python_engine/charmander_v165_frontier.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
@@ -2804,11 +2803,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 11. Run Dr. Q (drQedwards/pmll) 5-Pillar Deep Audit & Upgrade Suite in BOTH normal and -O Python
   try {
     const t0 = Date.now();
-    const { stdout: pmllNormal } = await execAsync('python3 python_engine/pmll_drq_audit_engine.py', {
+    const { stdout: pmllNormal } = await execFileAsync('python3', ['python_engine/pmll_drq_audit_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
-    const { stdout: pmllOpt } = await execAsync('python3 -O python_engine/pmll_drq_audit_engine.py', {
+    const { stdout: pmllOpt } = await execFileAsync('python3', ['-O', 'python_engine/pmll_drq_audit_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
@@ -2851,11 +2850,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 12. Run V167 Quantum Hoare Logic (arXiv:2611.09822) × PMLL Agentic Wiki & Conference Synthesis in BOTH normal and -O Python
   try {
     const t0 = Date.now();
-    const { stdout: qhlNormal } = await execAsync('python3 python_engine/qhl_pmll_synthesis_engine.py', {
+    const { stdout: qhlNormal } = await execFileAsync('python3', ['python_engine/qhl_pmll_synthesis_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
-    const { stdout: qhlOpt } = await execAsync('python3 -O python_engine/qhl_pmll_synthesis_engine.py', {
+    const { stdout: qhlOpt } = await execFileAsync('python3', ['-O', 'python_engine/qhl_pmll_synthesis_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
@@ -2898,11 +2897,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
   // 13. Run V168 Ultimate Shor & Hybrid-Shor Synthesis Engine (Normal + -O SHA-256 Parity)
   try {
     const t0 = Date.now();
-    const { stdout: shorNormal } = await execAsync('python3 python_engine/shor_v168_ultimate_engine.py', {
+    const { stdout: shorNormal } = await execFileAsync('python3', ['python_engine/shor_v168_ultimate_engine.py'], {
       cwd: process.cwd(),
       timeout: 20000
     });
-    const { stdout: shorOpt } = await execAsync('python3 -O python_engine/shor_v168_ultimate_engine.py', {
+    const { stdout: shorOpt } = await execFileAsync('python3', ['-O', 'python_engine/shor_v168_ultimate_engine.py'], {
       cwd: process.cwd(),
       timeout: 20000
     });
@@ -2960,11 +2959,11 @@ algorithmsRouter.post('/verify-all', async (req, res) => {
 // Executes python_engine/riemann_frontier_suite.py live and returns full research & audit telemetry
 algorithmsRouter.get('/riemann-frontier', async (req, res) => {
   try {
-    const { stdout: rhNormal } = await execAsync('python3 python_engine/riemann_frontier_suite.py', {
+    const { stdout: rhNormal } = await execFileAsync('python3', ['python_engine/riemann_frontier_suite.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
-    const { stdout: rhOpt } = await execAsync('python3 -O python_engine/riemann_frontier_suite.py', {
+    const { stdout: rhOpt } = await execFileAsync('python3', ['-O', 'python_engine/riemann_frontier_suite.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -2987,11 +2986,11 @@ algorithmsRouter.get('/riemann-frontier', async (req, res) => {
 // Executes python_engine/aurora_seven_wonders_audit.py live and returns full peer-review & functional salvage telemetry
 algorithmsRouter.get('/aurora-audit', async (req, res) => {
   try {
-    const { stdout: auNormal } = await execAsync('python3 python_engine/aurora_seven_wonders_audit.py', {
+    const { stdout: auNormal } = await execFileAsync('python3', ['python_engine/aurora_seven_wonders_audit.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
-    const { stdout: auOpt } = await execAsync('python3 -O python_engine/aurora_seven_wonders_audit.py', {
+    const { stdout: auOpt } = await execFileAsync('python3', ['-O', 'python_engine/aurora_seven_wonders_audit.py'], {
       cwd: process.cwd(),
       timeout: 8000
     });
@@ -3014,11 +3013,11 @@ algorithmsRouter.get('/aurora-audit', async (req, res) => {
 // Executes python_engine/neon_ultra_auditor.py live in both normal and -O Python
 algorithmsRouter.get('/neon-audit', async (req, res) => {
   try {
-    const { stdout: neonNormal } = await execAsync('python3 python_engine/neon_ultra_auditor.py', {
+    const { stdout: neonNormal } = await execFileAsync('python3', ['python_engine/neon_ultra_auditor.py'], {
       cwd: process.cwd(),
       timeout: 10000
     });
-    const { stdout: neonOpt } = await execAsync('python3 -O python_engine/neon_ultra_auditor.py', {
+    const { stdout: neonOpt } = await execFileAsync('python3', ['-O', 'python_engine/neon_ultra_auditor.py'], {
       cwd: process.cwd(),
       timeout: 10000
     });
@@ -3041,11 +3040,11 @@ algorithmsRouter.get('/neon-audit', async (req, res) => {
 // Executes python_engine/charmander_v165_frontier.py in BOTH normal and -O Python and checks bit-exact SHA-256 parity
 algorithmsRouter.get('/v165-frontier', async (req, res) => {
   try {
-    const { stdout: v165Normal } = await execAsync('python3 python_engine/charmander_v165_frontier.py', {
+    const { stdout: v165Normal } = await execFileAsync('python3', ['python_engine/charmander_v165_frontier.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
-    const { stdout: v165Opt } = await execAsync('python3 -O python_engine/charmander_v165_frontier.py', {
+    const { stdout: v165Opt } = await execFileAsync('python3', ['-O', 'python_engine/charmander_v165_frontier.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
@@ -3123,11 +3122,11 @@ algorithmsRouter.post('/v165-experiment', async (req, res) => {
 // Executes python_engine/pmll_drq_audit_engine.py in BOTH normal and -O Python and checks bit-exact SHA-256 parity
 algorithmsRouter.get('/pmll-audit', async (req, res) => {
   try {
-    const { stdout: pmllNormal } = await execAsync('python3 python_engine/pmll_drq_audit_engine.py', {
+    const { stdout: pmllNormal } = await execFileAsync('python3', ['python_engine/pmll_drq_audit_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
-    const { stdout: pmllOpt } = await execAsync('python3 -O python_engine/pmll_drq_audit_engine.py', {
+    const { stdout: pmllOpt } = await execFileAsync('python3', ['-O', 'python_engine/pmll_drq_audit_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
@@ -3343,11 +3342,11 @@ algorithmsRouter.post('/fuse', (req, res) => {
 algorithmsRouter.get('/qhl-pmll-synthesis', async (_req, res) => {
   try {
     const t0 = Date.now();
-    const { stdout: normOut } = await execAsync('python3 python_engine/qhl_pmll_synthesis_engine.py', {
+    const { stdout: normOut } = await execFileAsync('python3', ['python_engine/qhl_pmll_synthesis_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
-    const { stdout: optOut } = await execAsync('python3 -O python_engine/qhl_pmll_synthesis_engine.py', {
+    const { stdout: optOut } = await execFileAsync('python3', ['-O', 'python_engine/qhl_pmll_synthesis_engine.py'], {
       cwd: process.cwd(),
       timeout: 12000
     });
@@ -3376,11 +3375,11 @@ algorithmsRouter.get('/qhl-pmll-synthesis', async (_req, res) => {
 algorithmsRouter.get('/shor-v168-ultimate', async (_req, res) => {
   try {
     const t0 = Date.now();
-    const { stdout: normOut } = await execAsync('python3 python_engine/shor_v168_ultimate_engine.py', {
+    const { stdout: normOut } = await execFileAsync('python3', ['python_engine/shor_v168_ultimate_engine.py'], {
       cwd: process.cwd(),
       timeout: 20000
     });
-    const { stdout: optOut } = await execAsync('python3 -O python_engine/shor_v168_ultimate_engine.py', {
+    const { stdout: optOut } = await execFileAsync('python3', ['-O', 'python_engine/shor_v168_ultimate_engine.py'], {
       cwd: process.cwd(),
       timeout: 20000
     });

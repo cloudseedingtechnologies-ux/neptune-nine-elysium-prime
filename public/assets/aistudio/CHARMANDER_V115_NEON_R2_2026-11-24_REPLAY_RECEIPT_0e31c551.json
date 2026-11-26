@@ -5,9 +5,9 @@
  "archive_bytes": 157679,
  "work_copy_ok": true,
  "deliveries": {
-  "/home/anthonyanthony/Downloads": true,
-  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
-  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+  "<LOCAL_HOST_WORKSPACE>/Downloads": true,
+  "<LOCAL_HOST_WORKSPACE>/Downloads/Charmander_Bundles": true,
+  "<LOCAL_HOST_WORKSPACE>/Desktop/Charmander_Bundles": true
  },
  "inner_hashes": "OK (263)",
  "replay": {

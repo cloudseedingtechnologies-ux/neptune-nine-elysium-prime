@@ -1,5 +1,5 @@
 import express from 'express';
-import { exec } from 'child_process';
+import { execFile } from 'child_process';
 
 export const toeRouter = express.Router();
 
@@ -50,16 +50,16 @@ toeRouter.get('/models', (req, res) => {
 
 toeRouter.post('/simulate', (req, res) => {
   const { model_id = 'lqg', coupling = 0.72, resolution = 100 } = req.body || {};
-  
+  const safeCoupling = Number.isFinite(Number(coupling)) ? Number(coupling) : 0.72;
   const startTime = Date.now();
-  
-  // Simulate unified field convergence
+
+  // Simulate unified field convergence (finite exploratory numerical model; clay_proof = 0)
   const trajectory = [];
   for (let i = 0; i < 20; i++) {
     const t = i * 0.1;
     trajectory.push({
       t,
-      potential: 1.0 + Math.sin(t * coupling) * Math.exp(-t * 0.5),
+      potential: 1.0 + Math.sin(t * safeCoupling) * Math.exp(-t * 0.5),
       entanglement: 0.95 + 0.05 * Math.tanh(t),
       metric_curvature: 0.00042 / (1.0 + t)
     });
@@ -69,9 +69,10 @@ toeRouter.post('/simulate', (req, res) => {
     success: true,
     execution_time_ms: Date.now() - startTime,
     model_id,
+    resolution,
     telemetry: {
       planck_length_res: '1.616e-35 m',
-      gauge_coupling: coupling,
+      gauge_coupling: safeCoupling,
       metric_curvature: trajectory[trajectory.length - 1].metric_curvature,
       entanglement_density: trajectory[trajectory.length - 1].entanglement,
       simulation_epoch: Math.floor(Math.random() * 10000),
@@ -81,20 +82,30 @@ toeRouter.post('/simulate', (req, res) => {
   });
 });
 
+// V174 Security Patch: Replaced shell `exec` string interpolation with `execFile`
+// and strict integer clamping [1, 100] to eliminate shell command injection (RCE).
 toeRouter.post('/tri-sync', (req, res) => {
   const { cycles = 5, target = 'NAVIER_STOKES' } = req.body || {};
-  
-  exec(`python3 python_engine/toe_convergence_runner.py ${cycles}`, { cwd: process.cwd() }, (err: any, stdout: string, stderr: string) => {
-    if (err) {
-      return res.status(500).json({ error: err.message, stderr });
-    }
-    res.json({
-      success: true,
-      target,
-      cycles,
-      stdout,
-      timestamp: new Date().toISOString()
-    });
-  });
-});
+  const parsedCycles = parseInt(String(cycles), 10);
+  const safeCycles = Number.isFinite(parsedCycles)
+    ? Math.max(1, Math.min(100, parsedCycles))
+    : 5;
 
+  execFile(
+    'python3',
+    ['python_engine/toe_convergence_runner.py', String(safeCycles)],
+    { cwd: process.cwd(), timeout: 30000 },
+    (err: Error | null, stdout: string, stderr: string) => {
+      if (err) {
+        return res.status(500).json({ error: err.message, stderr });
+      }
+      res.json({
+        success: true,
+        target: String(target).slice(0, 64),
+        cycles: safeCycles,
+        stdout,
+        timestamp: new Date().toISOString()
+      });
+    }
+  );
+});

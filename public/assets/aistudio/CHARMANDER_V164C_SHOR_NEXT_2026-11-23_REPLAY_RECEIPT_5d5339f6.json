@@ -5,15 +5,15 @@
  "archive_bytes": 162376,
  "work_copy_ok": true,
  "deliveries": {
-  "/home/anthonyanthony/Downloads": true,
-  "/home/anthonyanthony/Downloads/Charmander_Bundles": true,
-  "/home/anthonyanthony/Desktop/Charmander_Bundles": true
+  "<LOCAL_HOST_WORKSPACE>/Downloads": true,
+  "<LOCAL_HOST_WORKSPACE>/Downloads/Charmander_Bundles": true,
+  "<LOCAL_HOST_WORKSPACE>/Desktop/Charmander_Bundles": true
  },
  "inner_hashes": "OK (69)",
  "replay": {
   "status": "FAIL",
   "rc": 1,
-  "stderr": "B/'work'/'race_c.py'), str(i)], check=True, capture_output=True, env=dict(env, RACE_OUT=str(rr)))\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 577, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/home/anthonyanthony/projects/qforge-atlas/external/v164-neon-shor-intake-2026-11-23/venv164/bin/python', '/home/anthonyanthony/projects/qforge-atlas/external/v164c-shor-next-2026-11-23/seal/scratch/CHARMANDER_V164C_SHOR_NEXT_2026-11-23_receipt_hasbg_7o/x/CHARMANDER_V164C_SHOR_NEXT_2026-11-23/work/race_c.py', '0']' returned non-zero exit status 1.\n",
+  "stderr": "B/'work'/'race_c.py'), str(i)], check=True, capture_output=True, env=dict(env, RACE_OUT=str(rr)))\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/subprocess.py\", line 577, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['<LOCAL_HOST_WORKSPACE>/projects/qforge-atlas/external/v164-neon-shor-intake-2026-11-23/venv164/bin/python', '<LOCAL_HOST_WORKSPACE>/projects/qforge-atlas/external/v164c-shor-next-2026-11-23/seal/scratch/CHARMANDER_V164C_SHOR_NEXT_2026-11-23_receipt_hasbg_7o/x/CHARMANDER_V164C_SHOR_NEXT_2026-11-23/work/race_c.py', '0']' returned non-zero exit status 1.\n",
   "stdout": ""
  },
  "status": "FAIL",
